@@ -1,0 +1,3 @@
+[
+  { "category": "Role", "label": "Test Reviewer", "text": "WINNER: this text comes from segments.json and should be the one that loads." }
+]
