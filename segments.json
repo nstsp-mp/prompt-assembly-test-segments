@@ -1,0 +1,4 @@
+[
+  { "category": "Role", "label": "Test Reviewer", "text": "Act as a meticulous reviewer for this test fixture — café edition." },
+  { "category": "Task", "label": "Say hi", "text": "Respond with a short greeting so we know the segment loaded correctly." }
+]
